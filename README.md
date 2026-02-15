@@ -10,12 +10,12 @@
 ---
 
 ## 🚀 About Me
-- 🎓 CS Student with a passion for **Web Development & Problem Solving**  
+- 🎓 CS Student with a passion for **Web and Software Development**  
 - 💡 Love learning and exploring **new technologies**  
 - 🔥 Skilled in **C++** with **problem-solving skills**  
 - 🎨 Built **Modern frontend projects** using **HTML, CSS, JavaScript & Bootstrap**  
 - 🕒 Strong in **Time management & Communication skills**  
-- 🌱 Currently learning **Advanced frontend & exploring AI**  
+- 🌱 Currently doing **DSA and exploring AI**
 
 ---
 
@@ -40,6 +40,13 @@
 🔗 Check out my repositories [here](https://github.com/Nayab-Naeem)
 
 ---
+---
+
+## 📊 GitHub Stats
+<p align="center">
+ 
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Nayab-Naeem&theme=tokyonight&hide_border=true" />
+</p>
 
 ## 🌐 Connect with Me
 <p align="center">
