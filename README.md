@@ -34,9 +34,14 @@
 ---
 
 ## 📂 Featured Projects
-- 🛍️ **Pastel Shop Website** – Modern e-commerce frontend  
-- 🌍 **Pak Trends Blog Website** – Minimalist blog on culture & lifestyle  
-- 💼 **Budget Tracker Website** – Professional portfolio with animations  
+
+- 🐍 **Snake Game (Assembly 8086)** – Classic snake game built using low-level programming, handling keyboard input, screen rendering, and game logic without high-level libraries  
+
+- 🛍️ **Pastel Shop Website** – Modern e-commerce frontend with clean UI  
+
+- 🌍 **Pak Trends Blog Website** – Minimalist static blog frontend web on culture & lifestyle  
+
+- 💼 **Portfolio Website** – Personal portfolio frontend web with animations, dark mode, and responsive design  
 
 🔗 Check out my repositories [here](https://github.com/Nayab-Naeem)
 
