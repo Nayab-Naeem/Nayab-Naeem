@@ -10,12 +10,13 @@
 ---
 
 ## 🚀 About Me
-- 🎓 CS Student with a passion for **Web and Software Development**  
-- 💡 Love learning and exploring **new technologies**  
-- 🔥 Skilled in **C++** with **problem-solving skills**  
-- 🎨 Built **Modern frontend projects** using **HTML, CSS, JavaScript & Bootstrap**  
-- 🕒 Strong in **Time management & Communication skills**  
-- 🌱 Currently doing **DSA and exploring AI**
+- 🎓 CS Student with a passion for **Web and Software Development**
+- 🔥 Skilled in **C++** with strong problem-solving skills  
+- 💡 Strong foundation in **Data Structures & Algorithms (DSA)**  
+- 🧠 Academic exposure to **Software Engineering and Information Security**  
+- ⚙️ Experience with **Assembly (8086)** and low-level programming  
+- 🎨 Built **Modern frontend projects** using **HTML, CSS, JavaScript & Bootstrap**   
+- 🌱 Currently practicing **DataBase with SQL**
 
 ---
 
