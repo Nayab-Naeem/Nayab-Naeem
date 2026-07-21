@@ -12,24 +12,33 @@
 ## 🚀 About Me
 
 - 🎓 Computer Science Student passionate about **Web Development and Software Engineering**
-- 💻 Building responsive and interactive web applications with modern frontend technologies
 - 🔥 Strong programming foundation in **C++ and Problem Solving**
 - 💡 Solid understanding of **Data Structures & Algorithms (DSA)**
-- ⚛️ Experienced in building projects using **React.js, JavaScript, and Tailwind CSS**
-- 🎨 Skilled in creating clean, responsive UI designs with **HTML, CSS, Bootstrap & Tailwind CSS**
-- 🧠 Academic exposure to **Software Engineering, Information Security, and Databases**
+- ⚛️ Experienced in building projects with responsive UI designs using **HTML, CSS, JavaScript, React.js , Tailwind CSS and Bootstrap**
+- ⚙️ Developing backend applications using **Node.js and Express.js**
+- 🗄️ Working with databases including **SQL and PostgreSQL**
+- 🧠 Exposure to **SDLC, Information Security and DBMS**
 - ⚙️ Experience with **Assembly (8086)** and low-level programming
-- 🚀 Deployed frontend applications using **Vercel and Netlify**
-- 🌱 Currently improving my skills in **SQL, development and AI-powered applications**
+- 🚀 Deployed applications using **Vercel and Netlify**
+- 🌱 Currently improving my skills in **Backend Development and AI-powered applications**
 
 ---
-
 ## 🛠️ Tech Stack
 
 <p align="center">
 
-<!-- Languages -->
+<!-- Languages & Frontend -->
 <img src="https://skillicons.dev/icons?i=cpp,html,css,js,react,tailwind,bootstrap" />
+
+<br/>
+
+<!-- Backend -->
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+
+<br/>
+
+<!-- Database -->
+<img src="https://skillicons.dev/icons?i=postgres" />
 
 <br/>
 
@@ -37,9 +46,6 @@
 <img src="https://skillicons.dev/icons?i=git,github,vercel,netlify" />
 
 <br/>
-
-<!-- Database -->
-<img src="https://skillicons.dev/icons?i=mysql" />
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" width="45"/>
 
@@ -51,18 +57,18 @@
 
 - 💼 **Personal Portfolio Website**  
   Responsive portfolio website showcasing my skills, projects, and experience with modern UI design.
-  
-- 🐍 **Snake Game (Assembly 8086)**  
-  Classic snake game developed using low-level programming, handling keyboard input, screen rendering, and game logic without high-level libraries.
-
-- 🛍️ **Pastel Shop Website**  
-  Modern e-commerce frontend with responsive design, interactive UI, and cart functionality.
 
 - 🌍 **Pak Trends Website**  
   Cultural and lifestyle blog website with a clean interface and API integration for weather updates.
 
-- ⚛️ **React Mini Projects Hub**  
-  Collection of React applications demonstrating component-based architecture, hooks, state management, and interactive UI development.
+- 🛍️ **Pastel Shop Website**  
+  Modern e-commerce frontend with responsive design, interactive UI, and cart functionality.
+
+- 🐍 **Snake Game**  
+  Classic snake game developed using low-level programming, handling keyboard input, screen rendering, and game logic without high-level libraries.
+
+- ⚛️ **React Hub**  
+  Collection of React applications demonstrating component-based architecture, hooks, state management and interactive UI development.
 
 
 🔗 Explore my repositories: [GitHub](https://github.com/Nayab-Naeem)
@@ -81,16 +87,21 @@
 
 ---
 
-## 🌐 Connect with Me
+## 🌐 Contact
 
 <p align="center">
 
 <a href="https://www.linkedin.com/in/nayabnaeemcs" target="_blank">
-LinkedIn Profile
+  <img src="https://img.shields.io/badge/LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
+<a href="mailto:nayabnaeem.tech@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-%23EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
 
 </p>
 
 ---
 
-⭐️ From [Nayab](https://github.com/Nayab-Naeem)
+⭐️ From [Nayab Naeem](https://github.com/Nayab-Naeem)
