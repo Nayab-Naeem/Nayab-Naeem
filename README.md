@@ -55,8 +55,14 @@
 
 ## 📂 Featured Projects
 
+- 📚 **Librariea (Full-Stack Website)**  
+  Librariea is a complete library management application built with React, Node.js, Express.js, and PostgreSQL. It features book, author, category, member, and borrow/return management, RESTful APIs, a responsive dashboard, search and filtering, and full CRUD functionality.
+  
 - 💼 **Personal Portfolio Website**  
-  Responsive portfolio website showcasing my skills, projects, and experience with modern UI design.
+  Responsive portfolio website showcasing my skills, projects and education with modern UI design using HTML, CSS, Bootstrap and Javascript .
+
+- ⚛️ **React Hub**  
+  Collection of React applications demonstrating component-based architecture, hooks, state management and interactive UI development.
 
 - 🌍 **Pak Trends Website**  
   Cultural and lifestyle blog website with a clean interface and API integration for weather updates.
@@ -67,8 +73,6 @@
 - 🐍 **Snake Game**  
   Classic snake game developed using low-level programming, handling keyboard input, screen rendering, and game logic without high-level libraries.
 
-- ⚛️ **React Hub**  
-  Collection of React applications demonstrating component-based architecture, hooks, state management and interactive UI development.
 
 
 🔗 Explore my repositories: [GitHub](https://github.com/Nayab-Naeem)
